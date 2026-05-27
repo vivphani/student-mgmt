@@ -1,0 +1,8 @@
+<?php
+require_once 'includes/auth.php';
+
+$_SESSION = [];
+session_destroy();
+
+header('Location: /student-mgmt/login.php');
+exit;

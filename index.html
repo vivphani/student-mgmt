@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Student Management System — Web Technology Prototype">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <div class="header-inner">
+        <span class="site-name">Student Management System</span>
+    </div>
+</header>
+
+<nav id="main-nav">
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#courses">Courses</a></li>
+        <li><a href="#enquiry">Enquiry</a></li>
+        <li><a href="login.php">Admin Login</a></li>
+    </ul>
+</nav>
+
+<main>
+
+    <!-- ── About ─────────────────────────────────── -->
+    <section id="about">
+        <h1>Welcome to the Student Management System</h1>
+
+        <aside>
+            <h3>Quick Facts &mdash; JSSSTU</h3>
+            <ul>
+                <li>Academic Year: 2025&ndash;26</li>
+                <li>Departments: 10+</li>
+                <li>UG Programmes: 10</li>
+                <li>PG Programmes: 5+</li>
+                <li>Total Intake: 966</li>
+                <li>Location: Mysuru, Karnataka</li>
+            </ul>
+        </aside>
+
+        <article>
+            <h2>About This Portal</h2>
+            <p>
+                This portal allows administrators to manage student records, track enrolment,
+                and maintain departmental course data. It is built as a web technology
+                prototype demonstrating HTML5, CSS, JavaScript, PHP and authentication concepts.
+            </p>
+            <p>
+                Prospective students and the general public can browse course offerings and
+                submit an enquiry using the form below. Enrolled students and administrative
+                staff log in via the <a href="login.php">Admin Login</a> page.
+            </p>
+        </article>
+
+        <div class="clearfix"></div>
+    </section>
+
+    <!-- ── Courses table ─────────────────────────── -->
+    <section id="courses">
+        <h2>Available Courses</h2>
+
+        <table>
+            <caption>Programme Catalogue &mdash; JSS Science and Technology University, Mysuru</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Programme</th>
+                    <th scope="col">Specialisation / Branch</th>
+                    <th scope="col">Department</th>
+                    <th scope="col">Duration</th>
+                    <th scope="col">Intake</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>B.E.</td>
+                    <td>Computer Science &amp; Engineering</td>
+                    <td>CSE</td>
+                    <td>4 years</td>
+                    <td>120</td>
+                </tr>
+                <tr>
+                    <td>B.E.</td>
+                    <td>Electronics &amp; Communication Engineering</td>
+                    <td>ECE</td>
+                    <td>4 years</td>
+                    <td>120</td>
+                </tr>
+                <tr>
+                    <td>B.E.</td>
+                    <td>Mechanical Engineering</td>
+                    <td>ME</td>
+                    <td>4 years</td>
+                    <td>120</td>
+                </tr>
+                <tr>
+                    <td>B.E.</td>
+                    <td>Civil Engineering</td>
+                    <td>CE</td>
+                    <td>4 years</td>
+                    <td>60</td>
+                </tr>
+                <tr>
+                    <td>B.E.</td>
+                    <td>Information Science &amp; Engineering</td>
+                    <td>ISE</td>
+                    <td>4 years</td>
+                    <td>60</td>
+                </tr>
+                <tr>
+                    <td>B.E.</td>
+                    <td>Electrical &amp; Electronics Engineering</td>
+                    <td>EEE</td>
+                    <td>4 years</td>
+                    <td>60</td>
+                </tr>
+                <tr>
+                    <td>B.E.</td>
+                    <td>Biotechnology</td>
+                    <td>BT</td>
+                    <td>4 years</td>
+                    <td>60</td>
+                </tr>
+                <tr>
+                    <td>B.E.</td>
+                    <td>Artificial Intelligence &amp; Machine Learning</td>
+                    <td>AIML</td>
+                    <td>4 years</td>
+                    <td>60</td>
+                </tr>
+                <tr>
+                    <td>B.E.</td>
+                    <td>Industrial Engineering &amp; Management</td>
+                    <td>IEM</td>
+                    <td>4 years</td>
+                    <td>60</td>
+                </tr>
+                <tr>
+                    <td>BCA</td>
+                    <td>Bachelor of Computer Applications</td>
+                    <td>MCA Dept.</td>
+                    <td>3 years</td>
+                    <td>60</td>
+                </tr>
+                <tr>
+                    <td>M.Tech</td>
+                    <td>Computer Science &amp; Engineering</td>
+                    <td>CSE</td>
+                    <td>2 years</td>
+                    <td>18</td>
+                </tr>
+                <tr>
+                    <td>M.Tech</td>
+                    <td>VLSI Design &amp; Embedded Systems</td>
+                    <td>ECE</td>
+                    <td>2 years</td>
+                    <td>18</td>
+                </tr>
+                <tr>
+                    <td>MBA</td>
+                    <td>Master of Business Administration</td>
+                    <td>Management</td>
+                    <td>2 years</td>
+                    <td>60</td>
+                </tr>
+                <tr>
+                    <td>MCA</td>
+                    <td>Master of Computer Applications</td>
+                    <td>MCA Dept.</td>
+                    <td>2 years</td>
+                    <td>60</td>
+                </tr>
+                <tr>
+                    <td>M.Sc.</td>
+                    <td>Data Science</td>
+                    <td>CSE</td>
+                    <td>2 years</td>
+                    <td>30</td>
+                </tr>
+                <tr>
+                    <td>Ph.D.</td>
+                    <td>Research &mdash; All Engineering &amp; Science Depts.</td>
+                    <td>Various</td>
+                    <td>Up to 6 years</td>
+                    <td>&mdash;</td>
+                </tr>
+            </tbody>
+            <tfoot>
+                <tr>
+                    <td colspan="4">Total sanctioned intake (UG + PG, excluding Ph.D.)</td>
+                    <td>966</td>
+                </tr>
+            </tfoot>
+        </table>
+    </section>
+
+    <!-- ── Enquiry form ───────────────────────────── -->
+    <section id="enquiry">
+        <h2>Send an Enquiry</h2>
+        <p>Fill in the form below and we will get back to you within two working days.</p>
+
+        <!--
+            This form demonstrates HTML5 form elements:
+            fieldset, legend, label, input types, required, pattern, textarea.
+            It uses mailto: so no server is needed on this static page.
+        -->
+        <form action="mailto:info@example.edu" method="post" enctype="text/plain"
+              id="enquiry-form" novalidate>
+
+            <fieldset>
+                <legend>Personal Details</legend>
+
+                <div class="form-group">
+                    <label for="full-name">Full Name <span aria-hidden="true">*</span></label>
+                    <input type="text" id="full-name" name="full_name"
+                           required minlength="2" placeholder="e.g. Jane Doe">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address <span aria-hidden="true">*</span></label>
+                    <input type="email" id="email" name="email"
+                           required placeholder="e.g. jane@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" name="phone"
+                           pattern="[0-9]{10}" placeholder="10-digit mobile number">
+                </div>
+            </fieldset>
+
+            <fieldset>
+                <legend>Course Interest</legend>
+
+                <div class="form-group">
+                    <label for="course-interest">Course you are interested in</label>
+                    <select id="course-interest" name="course_interest">
+                        <option value="">-- Select a programme --</option>
+                        <optgroup label="B.E. (4 years)">
+                            <option value="BE-CSE">B.E. &mdash; Computer Science &amp; Engineering</option>
+                            <option value="BE-ECE">B.E. &mdash; Electronics &amp; Communication Engg.</option>
+                            <option value="BE-ME">B.E. &mdash; Mechanical Engineering</option>
+                            <option value="BE-CE">B.E. &mdash; Civil Engineering</option>
+                            <option value="BE-ISE">B.E. &mdash; Information Science &amp; Engineering</option>
+                            <option value="BE-EEE">B.E. &mdash; Electrical &amp; Electronics Engg.</option>
+                            <option value="BE-BT">B.E. &mdash; Biotechnology</option>
+                            <option value="BE-AIML">B.E. &mdash; Artificial Intelligence &amp; ML</option>
+                            <option value="BE-IEM">B.E. &mdash; Industrial Engineering &amp; Management</option>
+                        </optgroup>
+                        <optgroup label="Other UG">
+                            <option value="BCA">BCA &mdash; Bachelor of Computer Applications</option>
+                        </optgroup>
+                        <optgroup label="PG Programmes">
+                            <option value="MTECH-CSE">M.Tech &mdash; Computer Science &amp; Engineering</option>
+                            <option value="MTECH-VLSI">M.Tech &mdash; VLSI Design &amp; Embedded Systems</option>
+                            <option value="MBA">MBA &mdash; Master of Business Administration</option>
+                            <option value="MCA">MCA &mdash; Master of Computer Applications</option>
+                            <option value="MSC-DS">M.Sc. &mdash; Data Science</option>
+                        </optgroup>
+                        <optgroup label="Research">
+                            <option value="PHD">Ph.D. &mdash; Research Programme</option>
+                        </optgroup>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Your Message <span aria-hidden="true">*</span></label>
+                    <textarea id="message" name="message" required
+                              placeholder="Tell us about yourself or ask a question..."></textarea>
+                </div>
+            </fieldset>
+
+            <button type="submit" class="btn btn-primary">Send Enquiry</button>
+            <button type="reset" class="btn btn-secondary" style="margin-left:.5rem">Clear</button>
+
+        </form>
+    </section>
+
+</main>
+
+<footer>
+    <p>Student Management System &mdash; Web Technology Prototype &copy; 2025</p>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

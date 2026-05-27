@@ -1,0 +1,14 @@
+# Uploaded student photos
+uploads/*
+!uploads/.gitkeep
+
+# Auth log
+logs/*
+!logs/.gitkeep
+
+# XAMPP / OS noise
+.DS_Store
+Thumbs.db
+
+# Seed script (run once, then deleted)
+seed.php
